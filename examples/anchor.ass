@@ -1,0 +1,21 @@
+[Script Info]
+Title: Anchor study
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 240
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Text,Arial,38,&H00F5F3EC,&H00F5F3EC,&H001A100C,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.00,Text,,0,0,0,,{\an7\pos(0,119)\p1\1c&H48362A&}m 0 0 l 720 0 720 1 0 1
+Dialogue: 1,0:00:00.00,0:00:03.00,Text,,0,0,0,,{\pos(48,60)\fs22\1c&HDAC19B&}A
+Dialogue: 1,0:00:00.00,0:00:03.00,Text,,0,0,0,,{\pos(360,60)}Hold the light
+Dialogue: 2,0:00:00.32,0:00:02.74,Text,,0,0,0,,{\an7\move(537,88,656,88,110,1910)\fad(230,540)\p1\1c&H91D8FF&\blur0.6}m 0 0 l 42 -2 48 -5 53 0 48 5 42 2
+Dialogue: 1,0:00:00.00,0:00:03.00,Text,,0,0,0,,{\pos(48,180)\fs22\1c&HDAC19B&}B
+Dialogue: 1,0:00:00.00,0:00:03.00,Text,,0,0,0,,{\pos(360,180)}Hold the light
+Dialogue: 2,0:00:00.32,0:00:02.74,Text,,0,0,0,,{\an7\move(320,208,439,208,110,1910)\fad(230,540)\p1\1c&H91D8FF&\blur0.6}m 0 0 l 42 -2 48 -5 53 0 48 5 42 2
