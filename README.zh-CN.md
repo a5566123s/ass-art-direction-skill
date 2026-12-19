@@ -1,4 +1,4 @@
-# ASS 歌词视觉导演
+# ASS Art Direction Skill · ASS 字幕视觉导演
 
 [English](README.md) · [技能入口](SKILL.md) · [审美决策手册](references/aesthetics.md) · [24 条反例](references/anti-patterns.md)
 
@@ -14,11 +14,30 @@
 
 ## 安装与调用
 
-将仓库目录命名为 `ass-lyric-art-direction`，放到 Codex 的 `$CODEX_HOME/skills/` 下。未自定义时通常为 `~/.codex/skills/`。确保技能目录下直接包含 SKILL.md，避免解压后多套一层目录。打开新会话，按任务提供视频、字幕或时间段。
+GitHub 仓库名为 `ass-art-direction-skill`，安装目录名为 `ass-art-direction`，调用时使用 `$ass-art-direction`。任选一种方式安装。
 
-> 使用 $ass-lyric-art-direction 审查这个副歌。找出三处最影响观看的地方，给时间码、画面依据、建议及验证方式。先不改文件。
+**Windows PowerShell**
 
-> 使用 $ass-lyric-art-direction 在 ASS 副本上试做这一句。做两段等长原速预览，保持亮度速度一致，只比较强调线的位置。
+```powershell
+$codexRoot = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+git clone https://github.com/a5566123s/ass-art-direction-skill.git (Join-Path $codexRoot 'skills/ass-art-direction')
+```
+
+**macOS / Linux**
+
+```sh
+git clone https://github.com/a5566123s/ass-art-direction-skill.git "${CODEX_HOME:-$HOME/.codex}/skills/ass-art-direction"
+```
+
+**手动安装**　下载仓库 ZIP，解压后将包含 `SKILL.md` 的目录改名为 `ass-art-direction`，放到 `$CODEX_HOME/skills/` 下。未设置 `CODEX_HOME` 时使用 `~/.codex/skills/`。
+
+已安装旧版的用户可先更新通用版文件，再将原安装目录改为新名称，避免重复安装。打开新会话，按需附上视频和字幕。
+
+## 调用示例
+
+> 使用 `$ass-art-direction` 审查这个副歌。找出三处最影响观看的地方，给时间码、画面依据、建议及验证方式。先不改文件。
+
+> 使用 `$ass-art-direction` 在 ASS 副本上试做这一句。做两段等长原速预览，保持亮度速度一致，只比较强调线的位置。
 
 阅读和调用指南无需额外 Python 依赖。渲染示例需要带 libass 的 FFmpeg 和可用字体。技能提供设计、实现与审片方法，实际读片和渲染取决于宿主环境。只给字幕时，可以先讨论节奏与排版，无法确认与原画的配合。
 

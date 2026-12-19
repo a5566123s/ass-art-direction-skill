@@ -1,4 +1,4 @@
-# ASS Lyric Art Direction
+# ASS Art Direction Skill
 
 [简体中文](README.zh-CN.md) · [Skill](SKILL.md) · [Design decisions](references/aesthetics.md) · [24 failure cases](references/anti-patterns.md)
 
@@ -12,11 +12,30 @@ Both accents have the same brightness, shape and speed. Only the horizontal anch
 
 ## Use it
 
-Copy this repository as a folder named `ass-lyric-art-direction` under `$CODEX_HOME/skills/` (normally `~/.codex/skills/`). Keep SKILL.md directly inside that folder. In a new session, attach a clip and its subtitles if available, then try one of these prompts.
+The GitHub repository is `ass-art-direction-skill`. Install it in a directory named `ass-art-direction` and invoke it with `$ass-art-direction`. Choose one installation method.
 
-> Use $ass-lyric-art-direction to review the chorus. Give timecodes, a competing explanation for each issue and one test. Do not edit the files.
+**Windows PowerShell**
 
-> Use $ass-lyric-art-direction to make two previews of the same shot. Keep the timing and color identical. Change only the placement of the accent.
+```powershell
+$codexRoot = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+git clone https://github.com/a5566123s/ass-art-direction-skill.git (Join-Path $codexRoot 'skills/ass-art-direction')
+```
+
+**macOS / Linux**
+
+```sh
+git clone https://github.com/a5566123s/ass-art-direction-skill.git "${CODEX_HOME:-$HOME/.codex}/skills/ass-art-direction"
+```
+
+**Manual installation**　Download the repository ZIP, extract it, rename the folder containing `SKILL.md` to `ass-art-direction`, and place it under `$CODEX_HOME/skills/` (default `~/.codex/skills/`).
+
+If upgrading, update the existing public skill files and rename its installation folder instead of installing a second copy. Start a new session and attach a clip and subtitles as needed.
+
+## Example prompts
+
+> Use `$ass-art-direction` to review the chorus. Give timecodes, a competing explanation for each issue and one test. Do not edit the files.
+
+> Use `$ass-art-direction` to make two previews of the same shot. Keep the timing and color identical. Change only the placement of the accent.
 
 Without a skill host, use the [guide](references/aesthetics.md) and [prompts](prompts/review.md) directly. Reading the skill needs no additional package. Rendering the included sample needs FFmpeg with libass and a suitable font. The skill supplies design guidance, not a bundled renderer. Media access and export capabilities depend on the host.
 

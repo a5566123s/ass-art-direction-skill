@@ -1,9 +1,9 @@
 ---
-name: ass-lyric-art-direction
+name: ass-art-direction
 description: 为动画、音乐视频、演出录像和歌词视频设计或审查 ASS 歌词动效。根据镜头、歌词、音乐和阅读任务决定视觉层次、角色意象、节奏、配色与留白，制作分段对照或诊断特效突兀、难读、抢戏等问题。Use for ASS karaoke art direction, shot-aware typesetting and visual critique. 单纯翻译、转码或校时无需启用。
 ---
 
-# ASS Lyric Art Direction
+# ASS Art Direction
 
 用用户的语言交付。先明确这次要的是审片、设计方案、局部试样、字幕制作还是已确认版本的输出。用户只要求建议时不改素材。需要试样时在副本上工作，保留基线及已确认的其他修改。用户要求先预览时等其选定再压制，已选定就沿用该版本。参考片用来分析设计规律。
 

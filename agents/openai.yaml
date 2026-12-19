@@ -1,4 +1,4 @@
 interface:
-  display_name: "ASS Lyric Art Direction · 歌词视觉导演"
+  display_name: "ASS Art Direction · 字幕视觉导演"
   short_description: "按镜头设计 ASS 歌词动效，诊断视觉冲突，比较方案并复核可读性"
-  default_prompt: "请用 $ass-lyric-art-direction 分析这段素材，指出适合强化和留白的镜头，并说明如何验证。"
+  default_prompt: "请用 $ass-art-direction 分析这段素材，指出适合强化和留白的镜头，并说明如何验证。"
