@@ -16,11 +16,16 @@ description: 为动画、音乐视频、演出录像和歌词视频设计或审�
 3. 用原速全画面判断叙事与注意力，用局部逐帧检查字形、避让、轨迹和色边。效果不成立时按[反例库](references/anti-patterns.md)找原因，先改一个变量。保留能解释的差异。
 4. 交付时标清时间窗、具体改动、推荐理由和未验证项。区分素材事实、审美判断和测试结果。新反馈只作用于对应范围，用户明确拒绝的元素不要换个名字加回来。
 
+按镜头决定动效密度。叙事特写可以只留笔触和光色，节奏鲜明的段落可以连续换动作，用主字体、配色或材质维持统一。先辨认推拉、横移、角色发力和前景遮挡，再选运动方向。整句换位优先，有自然遮挡时也可在句中切换位置，核对遮挡前后的阅读顺序。
+
+用户提供系列旧作时，尽量用配套片源、ASS 和字体渲染后原速观看。要复用某个动作，回查对应事件的锚点、时长、变形与退场，再对照新镜头试放。
+
 ## 按任务选读
 
 - 角色、重复段落、留白与伏笔见[叙事](references/visual-storytelling.md)。
 - 轨迹、转场、粒子见[运动](references/motion-design.md)。亮度和发光见[光色](references/color-and-light.md)。
 - 多语排版及署名避让见[文字](references/typography.md)。修改事件前读[ASS 实现](references/ass-techniques.md)。
-- 做预览、复盘和交付时读[验证](references/quality-checks.md)。需要示例时看[四个原创分镜](examples/scenes.md)及[单变量对照](examples/contrast.md)。
+- 做跟唱、预览、复盘和交付时读[验证](references/quality-checks.md)。需要示例时看[四个原创分镜](examples/scenes.md)及[单变量对照](examples/contrast.md)。
+- 多种动效、跟唱分层、长音、遮挡换位与系列呼应见[《更衣人偶》第二季 OP 案例](references/doll.md)。
 
 不把其他作品的角色、粒子、固定尺寸、时间码、编码参数或审美偏好当成默认要求。

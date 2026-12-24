@@ -41,6 +41,7 @@ Without a skill host, use the [guide](references/aesthetics.md) and [prompts](pr
 
 ## Explore
 
+- [Case study in Chinese · Karaoke timing, camera motion and occlusion in My Dress-Up Darling Season 2](references/doll.md)
 - [Shot concepts](examples/scenes.md) and [visual storytelling](references/visual-storytelling.md)
 - [Motion](references/motion-design.md), [color](references/color-and-light.md) and [typography](references/typography.md)
 - [ASS implementation](references/ass-techniques.md) and [quality checks](references/quality-checks.md)

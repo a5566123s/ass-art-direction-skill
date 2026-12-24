@@ -47,6 +47,7 @@ git clone https://github.com/a5566123s/ass-art-direction-skill.git "${CODEX_HOME
 |---|---|
 | 想增加特效，但说不清为什么 | [审美决策](references/aesthetics.md) · [叙事](references/visual-storytelling.md) |
 | 太淡、突兀、廉价、花哨、难读 | [反例库](references/anti-patterns.md) · [光色](references/color-and-light.md) |
+| 多种动效、逐字跟唱与遮挡换位 | [《更衣人偶》第二季 OP 案例](references/doll.md) |
 | 想把人物动作变成排版 | [原创分镜](examples/scenes.md) · [运动](references/motion-design.md) |
 | 双语、署名、末字与裁切 | [文字](references/typography.md) · [实现](references/ass-techniques.md) |
 | 需要比较版本和交付 | [质量检查](references/quality-checks.md) |
