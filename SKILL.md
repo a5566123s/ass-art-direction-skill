@@ -1,6 +1,6 @@
 ---
 name: ass-art-direction
-description: 为动画、音乐视频、演出录像和歌词视频设计或审查 ASS 歌词动效。根据镜头、歌词、音乐和阅读任务决定视觉层次、角色意象、节奏、配色与留白，制作分段对照或诊断特效突兀、难读、抢戏等问题。Use for ASS karaoke art direction, shot-aware typesetting and visual critique. 单纯翻译、转码或校时无需启用。
+description: 为动画、音乐视频、演出录像和歌词视频设计或审查 ASS 歌词动效。根据镜头、歌词、音乐和阅读任务决定视觉层次、角色意象、节奏、配色与留白，制作分段对照或诊断特效突兀、难读、抢戏等问题。Use for ASS karaoke art direction, shot-aware typesetting and visual critique. 也适用于优化 libass 预览性能、压缩 ASS 文件和逐帧验证画面一致性。单纯翻译、转码或校时无需启用。
 ---
 
 # ASS Art Direction
@@ -24,6 +24,7 @@ description: 为动画、音乐视频、演出录像和歌词视频设计或审�
 
 ## 按任务选读
 
+- 遇到播放卡顿、拖轴慢、ASS 体积过大或要求无损精简时，读[libass 性能与体积优化](references/libass-performance.md)。分别验证画面、渲染耗时和文件大小。
 - 角色、重复段落、留白与伏笔见[叙事](references/visual-storytelling.md)。
 - 轨迹、转场、粒子见[运动](references/motion-design.md)。亮度和发光见[光色](references/color-and-light.md)。
 - 多语排版及署名避让见[文字](references/typography.md)。修改事件前读[ASS 实现](references/ass-techniques.md)。
