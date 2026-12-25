@@ -24,7 +24,7 @@ description: 为动画、音乐视频、演出录像和歌词视频设计或审�
 
 ## 按任务选读
 
-- 遇到播放卡顿、拖轴慢、ASS 体积过大或要求无损精简时，读[libass 性能与体积优化](references/libass-performance.md)。分别验证画面、渲染耗时和文件大小。
+- 遇到播放卡顿、拖轴慢、ASS 体积过大或要求无损精简时，读[libass 性能与体积优化](references/libass-performance.md)。分别验证画面、渲染耗时和文件大小。实际操作优先用[ASS 命令行工具](references/ass-tool.md)和 [ass_tool.py](scripts/ass_tool.py)。保留原件，压缩后对新旧版交替测速。
 - 角色、重复段落、留白与伏笔见[叙事](references/visual-storytelling.md)。
 - 轨迹、转场、粒子见[运动](references/motion-design.md)。亮度和发光见[光色](references/color-and-light.md)。
 - 多语排版及署名避让见[文字](references/typography.md)。修改事件前读[ASS 实现](references/ass-techniques.md)。

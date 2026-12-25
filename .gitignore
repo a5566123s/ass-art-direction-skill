@@ -11,3 +11,4 @@ Thumbs.db
 *.otf
 *.aep
 *.zip
+/runtime/

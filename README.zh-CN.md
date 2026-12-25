@@ -45,6 +45,7 @@ git clone https://github.com/a5566123s/ass-art-direction-skill.git "${CODEX_HOME
 
 | 我现在遇到的问题 | 推荐阅读 |
 |---|---|
+| 统计体积、测试 libass 耗时、精简矢量事件或逐帧验证 | [命令行工具](references/ass-tool.md) · [验收方法](references/libass-performance.md) |
 | 想增加特效，但说不清为什么 | [审美决策](references/aesthetics.md) · [叙事](references/visual-storytelling.md) |
 | 太淡、突兀、廉价、花哨、难读 | [反例库](references/anti-patterns.md) · [光色](references/color-and-light.md) |
 | 多种动效、逐字跟唱与遮挡换位 | [《更衣人偶》第二季 OP 案例](references/doll.md) |

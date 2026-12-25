@@ -41,6 +41,8 @@ Without a skill host, use the [guide](references/aesthetics.md) and [prompts](pr
 
 ## Explore
 
+- [ASS command-line tools](references/ass-tool.md) for size analysis, libass benchmarks, verified vector compaction and frame comparisons. Run `python scripts/ass_tool.py --help` with Python 3.10+. Rendering requires a local libass shared library. Video timestamps require ffprobe.
+
 - [Case study in Chinese · Karaoke timing, camera motion and occlusion in My Dress-Up Darling Season 2](references/doll.md)
 - [Shot concepts](examples/scenes.md) and [visual storytelling](references/visual-storytelling.md)
 - [Motion](references/motion-design.md), [color](references/color-and-light.md) and [typography](references/typography.md)
